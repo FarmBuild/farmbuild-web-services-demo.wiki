@@ -11,7 +11,9 @@ Dev environment
 Using Susan's farm data, execute the Soil Area Service to verify successful execution of the service and 
 
 **Pre-Condition:**
+
 Authentication has occurred
+
 Upload of Susan's farm data
 
 **Steps to Complete:**
