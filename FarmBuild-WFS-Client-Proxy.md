@@ -1,4 +1,3 @@
-## FarmBuild WFS Client Proxy
 
 This is a C# Self-Host project to demo the hosting WFS Service to a Token from Identity Server and return the Rest Services hosted by FarmBuild. The authentication is using Thinktecture Identity Model to generate the Access Token to connect to the FarmBuild Web Services. Thinktecture Identity Server is a .NET/Katana-based framework and hostable component that allows implementing access control for FarmBuild web Services using protocols like OpenID Connect and OAuth2. Refer http://identityserver.github.io/Documentation/docs/ for Thinktecture documentation. The project source, FarmBuild.WFS.ClientProxy is in the src folder.
 
