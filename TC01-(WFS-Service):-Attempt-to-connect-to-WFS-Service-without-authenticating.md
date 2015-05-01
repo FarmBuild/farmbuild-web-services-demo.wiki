@@ -2,7 +2,7 @@
 Using a web browser, attempt to connect to the WFS service without authenticating
 
 **Type:** 
-Automated via protractor
+Automated via end to end test
 
 **Environment:** 
 Dev environment
