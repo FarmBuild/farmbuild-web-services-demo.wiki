@@ -37,7 +37,7 @@ The code snippet is as follows:
 
 ### FarmBuild Get Services - Soil and Parcels
 
-Accessing the FarmBuild Services Get service through a WebRequest object with a Method of "GET", ContentType "text/json" and web header collection that has header "Authorization" and "Bearer " + "eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiIsIng1dCI6InpmUDJxREpRSEdyZXU1RVRMeE4zUVpQd0xuUSIsImtpZCI6InpmUDJxREpRSEdyZXU1RVRMeE4zUVpQd0xuUSJ9.eyJjbGllbnRfaWQiOiJURVNUQ0xJRU5UIiwic2NvcGUiOlsiQ0xJTUFURV9EQVRBX1NFUlZJQ0V". 
+Accessing the FarmBuild Services Get service through a WebRequest object with a Method of "GET", ContentType "text/json" and web header collection that has header "Authorization" and "Bearer " + "eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiIsIng1dCI6InpmUDJxREpRSEdyZXU1RVRMeE4zUVpQd0xuUSIsImtpZCI6InpmUDJxREpRSEdyZXU1RVRMeE4zUVpQd0xuUSJ9.eyJjbGllbnRfaWQiOiJURVNUQ0xJRU5UIiwic2NvcGUiOlsiQ0xJTUFURV9EQVRBX1NFU". 
 
 In the code the token is been obtain from deserialise the TokenResponse.Json (JWT Token), and it contains the Bearer token type.  Using an asynchronous function the web request obtains a Http Web Response from the FarmBuild services.  The Http Web Response has GetResponseStream function that will return the Json result to the function.
 
