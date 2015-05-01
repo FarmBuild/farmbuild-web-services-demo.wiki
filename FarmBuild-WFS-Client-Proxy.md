@@ -41,7 +41,7 @@ Accessing the FarmBuild Services Get service through a WebRequest object with a 
 
 In the code the token is been obtain from deserialise the TokenResponse.Json (JWT Token), and it contains the Bearer token type.  Using an asynchronous function the web request obtains a Http Web Response from the FarmBuild services.  The Http Web Response has GetResponseStream function that will return the Json result to the function.
 
-            public static async Task<dynamic> GetApi(Token token, string requestUrl)
+    public static async Task<dynamic> GetApi(Token token, string requestUrl)
         {
             try
             {
