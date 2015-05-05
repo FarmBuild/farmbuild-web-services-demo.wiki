@@ -19,3 +19,7 @@ The POST head should include an Authorization as describe above.
 The POST body should include the Farm Build data as below.
 
 ![](https://raw.githubusercontent.com/FarmBuild/farmbuild-web-services-demo/master/docs/farmbuild-soil/images/farm_data.png?token=ALrT1DoJMZUc4n7PgEOQT51cDwdJIXx6ks5VUXTLwA%3D%3D)
+
+Output append together Farm Data as below
+
+![](https://raw.githubusercontent.com/FarmBuild/farmbuild-web-services-demo/master/docs/farmbuild-soil/images/soil_area_output.png?token=ALrT1Ad4NoB8yTb69o7nkCv5WCYpbmp8ks5VUXU0wA%3D%3D)
