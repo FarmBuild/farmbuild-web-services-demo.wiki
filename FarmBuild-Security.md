@@ -8,7 +8,7 @@ ClientId + Client Secret (API Key) + Scope post via Callbacks—recommended for 
 #### OAuth2 Endpoints
 https://farmbuild-sts.dev.ag.ecodev.vic.gov.au/core/connect/token
 
-The response returned contains an authorization access token depending on the scopes. Current the FarmBuild Services has 3 scopes as described below. The (third-party) application obtains the token from the FarmBuild Identity Server to access the Web Services based on the scopes.
+The response returned contains an authorization access token depending on the scopes. The FarmBuild Services has 3 scopes as described below. The (third-party) application obtains the token from the FarmBuild Identity Server to access the Web Services based on the scopes.
 
 ![](https://raw.githubusercontent.com/FarmBuild/farmbuild/gh-pages/images/farmbuild-web-services-demo/access_token.png)
 
