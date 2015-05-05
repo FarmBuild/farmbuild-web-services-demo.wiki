@@ -12,7 +12,7 @@ The response returned contains an authorization access token depending on the sc
 
 ![](https://raw.githubusercontent.com/FarmBuild/farmbuild/gh-pages/images/farmbuild-web-services-demo/access_token.png)
 
-##### FarmBuild Scopes:
+#### FarmBuild Scopes:
 
 WFS Services: WFS_SERVICES
 
