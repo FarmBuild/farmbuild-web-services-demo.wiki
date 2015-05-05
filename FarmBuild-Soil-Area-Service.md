@@ -17,3 +17,5 @@ Submit an HTTP POST request to the https://farmbuild-soil.dev.ag.ecodev.vic.gov.
 The POST head should include an Authorization as describe above.
 
 The POST body should include the Farm Build data as below.
+
+![](https://raw.githubusercontent.com/FarmBuild/farmbuild-web-services-demo/master/docs/farmbuild-soil/images/farm_data.png?token=ALrT1DoJMZUc4n7PgEOQT51cDwdJIXx6ks5VUXTLwA%3D%3D)
