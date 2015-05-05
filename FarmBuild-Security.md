@@ -1,11 +1,11 @@
 ## Authentication
 All requests to the FarmBuild Services require an access token. An access token can be obtained the following ways:
 
-#### OAuth
+### OAuth2
 ClientId + Client Secret (API Key) + Scope post via Callbacks—recommended for Web Apps. Refer to the image for the input payload.
 ![](https://raw.githubusercontent.com/FarmBuild/farmbuild/gh-pages/images/farmbuild-web-services-demo/authentication_token.png)
 
-#### OAuth2 Endpoints
+#### Endpoints
 https://farmbuild-sts.dev.ag.ecodev.vic.gov.au/core/connect/token
 
 The response returned contains an authorization access token depending on the scopes. The FarmBuild Services has 3 scopes as described below. The (third-party) application obtains the token from the FarmBuild Identity Server to access the Web Services based on the scopes.
