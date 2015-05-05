@@ -13,5 +13,7 @@ https://farmbuild-soil.dev.ag.ecodev.vic.gov.au/areas
 
 ### Using the Farm Build Soil Area Service
 Submit an HTTP POST request to the https://farmbuild-soil.dev.ag.ecodev.vic.gov.au/areas.
+
 The POST head should include an Authorization as describe above.
+
 The POST body should include the Farm Build data as below.
