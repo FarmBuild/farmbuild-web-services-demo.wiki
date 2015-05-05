@@ -11,6 +11,9 @@ The response is an authorized access token depending on the scopes. Current Farm
 ![](https://raw.githubusercontent.com/FarmBuild/farmbuild/gh-pages/images/farmbuild-web-services-demo/access_token.png)
 
 ###### FarmBuild Scopes:
-    WFS Services: WFS_SERVICES
-    Soil Area Services: SOIL_AREA_SERVICES
-    Climate Data Services: CLIMATE_DATA_SERVICES
+
+WFS Services: WFS_SERVICES
+
+Soil Area Services: SOIL_AREA_SERVICES
+
+Climate Data Services: CLIMATE_DATA_SERVICES
