@@ -21,5 +21,6 @@ The POST body should include the Farm Build data as below.
 ![](https://raw.githubusercontent.com/FarmBuild/farmbuild/gh-pages/images/farmbuild-web-services-demo/farm_data.png)
 
 Output append together Farm Data as below
+![image](https://raw.githubusercontent.com/FarmBuild/farmbuild/gh-pages/images/farmbuild-web-services-demo/soil_area_output.png)
 
-![](https://raw.githubusercontent.com/FarmBuild/farmbuild/gh-pages/images/farmbuild-web-services-demo/soil_area_output.png)
+[test](https://raw.githubusercontent.com/FarmBuild/farmbuild/gh-pages/images/farmbuild-web-services-demo/soil_area_output.png)
