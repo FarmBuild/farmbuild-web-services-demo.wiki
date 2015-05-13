@@ -1,7 +1,7 @@
 ## Introduction
 The FarmBuild Soil Area Service allows you to take the property and paddocks features as an input and provides a breakdown by soil class and type into area (Ha) and percentage of property and paddocks.
 
-The service is built in REST principles that ensures the URLs conforms to HTTP rules, so a wide range of clients can be used to interact with the service. The FarmBuild Soil Area Service requires an input of the Farm Data based on an GeoServer output in Json format as shown below and a Http POST service.
+The service is built in REST principles that ensures the URLs conform to HTTP rules, so that a wide range of clients can be used to interact with the service. The FarmBuild Soil Area Service requires an input of the Farm Data based on an GeoServer output in Json format as shown below and a Http POST service. The output will have the soil information broken down for each paddock and well as the whole farm.
 
 ### Authentication
 All requests to the FarmBuild Soil Area Service require an access tokens from FarmBuild Identity Server and input into the request header as follows. Refer [FarmBuild Authentication](https://github.com/FarmBuild/farmbuild-web-services-demo/wiki/FarmBuild-Authentication) to see how to obtain access token FarmBuild Security. It requires the scope to be SOIL_AREA_SERVICES.
