@@ -30,9 +30,11 @@ _**Expected Result:**_
 
 
 _**Step 2.**_ 
+
 Select Soils Sample from the ANZSoilML WFS URL
 
 _**Expected Result:**_
+
 1- Soils Sample xml is loaded
 
 2- The xml file contains a structure that includes:
@@ -42,12 +44,16 @@ _**Expected Result:**_
 
 
 _**Step 3.**_ 
+
 Select Go to resource from the ANZSoilML WFS URL
 
 _**Expected Result:**_
+
 1-  Go to resource xml is loaded
+
 2- The xml file contains a structure that includes:
-   - <om:featureOfInterest>
-   - <om:OM_Observation gml:id=
-   - <gsmlla:AnalyticalProcess gml:id=
+
+   - <ows:ServiceIdentification>
+   - <ows:Operation
+   - <FeatureType xmlns:anzsoil=
 
