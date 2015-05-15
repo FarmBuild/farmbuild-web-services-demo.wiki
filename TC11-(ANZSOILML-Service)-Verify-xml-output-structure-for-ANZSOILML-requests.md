@@ -4,7 +4,7 @@ _**Type:**_ Automated
 
 _**Environment:**_ Dev environment
 
-_**Description: **_
+_**Description:**_
 Access the ANZSoilML requests via the HTML page and verify the XML structure
 
 _**Pre-Condition:**_
