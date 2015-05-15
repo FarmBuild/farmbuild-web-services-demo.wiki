@@ -20,7 +20,9 @@ Select Lab result from the ANZSoilML WFS URL
 _**Expected Result:**_
 
 1- Lab result xml is loaded
+
 2- The xml file contains a structure that includes:
+
    - <om:featureOfInterest>
    - <om:OM_Observation gml:id=
    - <gsmlla:AnalyticalProcess gml:id=
@@ -32,6 +34,7 @@ Select Soils Sample from the ANZSoilML WFS URL
 
 _**Expected Result:**_
 1- Soils Sample xml is loaded
+
 2- The xml file contains a structure that includes:
    - <om:featureOfInterest>
    - <om:OM_Observation gml:id=
