@@ -19,36 +19,32 @@ Select Lab result from the ANZSoilML WFS URL
 
 _**Expected Result:**_
 
-1. Lab result xml is loaded
-2. The xml file contains a structure that includes:
-- <om:featureOfInterest>
-- <om:OM_Observation gml:id=
-- <gsmlla:AnalyticalProcess gml:id=
+1- Lab result xml is loaded
+2- The xml file contains a structure that includes:
+   - <om:featureOfInterest>
+   - <om:OM_Observation gml:id=
+   - <gsmlla:AnalyticalProcess gml:id=
 
-4. Link to Soils Sample available
-5. Link to Go to resource button available
+
 
 _**Step 2.**_ 
-
-
+Select Soils Sample from the ANZSoilML WFS URL
 
 _**Expected Result:**_
-
-
+1- Soils Sample xml is loaded
+2- The xml file contains a structure that includes:
+   - <om:featureOfInterest>
+   - <om:OM_Observation gml:id=
+   - <gsmlla:AnalyticalProcess gml:id=
 
 
 _**Step 3.**_ 
-
-
-
-_**Expected Result:**_
-
-
-
-
-_**Step 4.**_ 
-
-
+Select Go to resource from the ANZSoilML WFS URL
 
 _**Expected Result:**_
+1-  Go to resource xml is loaded
+2- The xml file contains a structure that includes:
+   - <om:featureOfInterest>
+   - <om:OM_Observation gml:id=
+   - <gsmlla:AnalyticalProcess gml:id=
 
