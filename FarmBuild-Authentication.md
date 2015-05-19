@@ -1,5 +1,5 @@
 ## Authentication
-All requests to the FarmBuild Services require an access token. The access token is obtained using OAuth2.
+All requests to the FarmBuild Services require an access tokens. The access tokens are obtained using OAuth2.
 
 #### OAuth2 Endpoint
 The following endpoint is used to access the FarmBuild Identity Server
