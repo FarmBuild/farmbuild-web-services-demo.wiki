@@ -22,7 +22,8 @@ https://farmbuild-ws.dev.ag.ecodev.vic.gov.au/parcels
 Submit an HTTP GET request to  https://farmbuild-ws.dev.ag.ecodev.vic.gov.au/soils.
 The GET head should include an Authorization as describe above.
 
-Optionally can include the filter parameter to specify the bounding box of the area been considered.
+Optionally, can include the "Filter" as a URL parameter to specify the bounding box of the area of concern.
+
 `<ogc:Filter><ogc:BBOX><ogc:PropertyName>Shape</ogc:PropertyName><gml:Box srsName="urn:x-ogc:def:crs:EPSG:4283"><gml:coordinates>145.57368096419663,-36.22801228957186 145.58260951039628,-36.224879531701255</gml:coordinates></gml:Box></ogc:BBOX></ogc:Filter>`
 
 ##Output
