@@ -4,7 +4,7 @@ _**Type:**_ Automated
 
 _**Environment:**_ Dev environment
 
-_**Description: **_
+_**Description:**_
 Access the ANZSoilML requests via the HTML page and ensure each successfully displays XML output
 
 _**Pre-Condition:**_
@@ -12,7 +12,7 @@ All ANZSoilML requests are available
 
 Access to https://data.qld.gov.au/dataset/qld-soil-data-services/resource/8d4a1425-629c-4685-9d32-e0cb1fd7dcb8
 
-_**Steps to Complete: **_
+_**Steps to Complete:**_
 
 _**Step 1.**_ 
 Enter ANZSoilML WFS URL into a web browser and hits 'Enter'
