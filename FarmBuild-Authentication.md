@@ -23,7 +23,8 @@ The following OAuth2 parameters are needed for the body of the token POST reques
 ![](https://raw.githubusercontent.com/FarmBuild/farmbuild/gh-pages/images/farmbuild-web-services-demo/authentication_token.png)
 
 #### OAuth2 Response
-The response returned contains an authorization access token. The FarmBuild Services have 3 scopes as described below, but only Soil Area Service requires a token. Any (third-party) application should obtain a token from the FarmBuild Identity Server, specifying the scope as 'SOIL_AREA_SERVICES'.
+The response returned contains an authorization access token. The FarmBuild Services have 3 services, but only Soil Area Service requires a token. Any (third-party) application should obtain a token from the FarmBuild Identity Server, specifying the scope as 'SOIL_AREA_SERVICES'.
+
 
 ![](https://raw.githubusercontent.com/FarmBuild/farmbuild/gh-pages/images/farmbuild-web-services-demo/access_token.png)
 
