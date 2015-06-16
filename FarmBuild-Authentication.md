@@ -1,5 +1,5 @@
 ## Authentication
-All requests to the FarmBuild Services require an access tokens. The access tokens are obtained using OAuth2.
+Soil area service in FarmBuild requires an access token. These access tokens can be obtained using OAuth2.
 
 #### OAuth2 Endpoint
 The following endpoint is used to access the FarmBuild Identity Server
@@ -23,15 +23,8 @@ The following OAuth2 parameters are needed for the body of the token POST reques
 ![](https://raw.githubusercontent.com/FarmBuild/farmbuild/gh-pages/images/farmbuild-web-services-demo/authentication_token.png)
 
 #### OAuth2 Response
-The response returned contains an authorization access token depending on the scopes. The FarmBuild Services have 3 scopes as described below. The (third-party) application obtains the token from the FarmBuild Identity Server to access the Web Services based on the scope specified.
+The response returned contains an authorization access token. The FarmBuild Services have 3 scopes as described below, but only Soil Area Service requires a token. Any (third-party) application should obtain a token from the FarmBuild Identity Server, specifying the scope as 'SOIL_AREA_SERVICES'.
 
 ![](https://raw.githubusercontent.com/FarmBuild/farmbuild/gh-pages/images/farmbuild-web-services-demo/access_token.png)
 
-#### FarmBuild Scopes:
-The following scopes are used to specify to the FarmBuild Identity Server which service you are requesting the authentication token access for:
 
-WFS Services: WFS_SERVICES
-
-Soil Area Services: SOIL_AREA_SERVICES
-
-Climate Data Services: CLIMATE_DATA_SERVICES
