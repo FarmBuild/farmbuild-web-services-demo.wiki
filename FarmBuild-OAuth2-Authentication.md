@@ -1,5 +1,5 @@
 ## Authentication
-FarmBuild Soil areas service implements OAuth2 authentication mechanism and requires a token for connection.  This token can be obtained from the FarmBuild identity server.  
+FarmBuild Soil Areas service implements OAuth2 authentication mechanism and requires a token for connection.  This token can be obtained from the FarmBuild identity server.  
 
 #### OAuth2 Endpoint
 The following endpoint is used to access the FarmBuild Identity Server
