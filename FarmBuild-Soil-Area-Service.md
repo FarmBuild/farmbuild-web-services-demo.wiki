@@ -9,10 +9,10 @@ All requests to the FarmBuild Soil Area Service require an access token from Far
 `Authorization - Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiIsIng1dCI6InpmUDJxREpRSEdyZXU1RVRMeE4zUVpQd0xuUSIsImtpZCI6InpmUDJxREpRSEdyZXU1RVRMeE4zUVpQd0xuUSJ9.eyJjbGllbnRfaWQiOiJURVNUQ0xJRU5UIiwic2NvcGUiOiJXRlNfU0VSVklDRVMiLCJpc3MiOiJodHRwczovL2Zhcm1idWlsZC1zdHMuZGV2LmFnLmVjb2Rldi52aWMuZ292LmF1L2NvcmUiLCJhdWQiOiJodHRwczovL2Zhcm1idWlsZC1zdHMuZGV2LmFnLmVjb2Rldi52aWMuZ292LmF1L2NvcmUvcmVzb3VyY2VzIiwiZXhwIjox`
 
 ### End point
-https://farmbuild-soil.dev.ag.ecodev.vic.gov.au/areas
+https://farmbuild-soil.agriculture.vic.gov.au/areas
 
 ### Using the Farm Build Soil Area Service
-Submit an HTTP POST request to the https://farmbuild-soil.dev.ag.ecodev.vic.gov.au/areas.
+Submit a HTTP POST request to the end point.
 
 The POST head should include an Authorization as describe above.
 
