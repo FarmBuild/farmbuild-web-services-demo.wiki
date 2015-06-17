@@ -1,5 +1,5 @@
 ## Introduction
-FarmBuild WFS Services are published from Geoserver to be used in mapping components and also for general client use. It has two services, soils and parcels.
+FarmBuild WFS Services are published from Geoserver to be used in mapping components and also for general client use. It has two services, soils and rural parcels.
 Key layer is soils (ie 1:10,000 mapping in irrigation areas and Gippsland). 
 
 Property will be published as a convenience but probably a rural filtered set and also updated only annually. 
@@ -14,12 +14,12 @@ https://farmbuild-wfs.agriculture.vic.gov.au/geoserver/farmbuild/wfs
 typeName=soils
 
 ###Rural parcels function type
-typeName=parcels
+typeName=ruralparcels
 
 ##Using the WFS Service
-Submit a JSONP request to  https://farmbuild-ws.dev.ag.ecodev.vic.gov.au/soils.
+Submit a JSONP request to  https://farmbuild-ws.dev.ag.ecodev.vic.gov.au/soils.  This service accepts standard WFS parameters.
 
-Optionally, can include the "Filter" as a URL parameter to specify the bounding box of the area of concern.
+Optionally, you can include the "Filter" as a URL parameter to specify the bounding box of the area of concern.
 
 `<ogc:Filter><ogc:BBOX><ogc:PropertyName>Shape</ogc:PropertyName><gml:Box srsName="urn:x-ogc:def:crs:EPSG:4283"><gml:coordinates>145.57368096419663,-36.22801228957186 145.58260951039628,-36.224879531701255</gml:coordinates></gml:Box></ogc:BBOX></ogc:Filter>`
 
