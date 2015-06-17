@@ -1,10 +1,10 @@
 ## Authentication
-Soil area service in FarmBuild requires an access token. These access tokens can be obtained using OAuth2.
+FarmBuild Soil areas service implements OAuth2 authentication mechanism and requires a token for connection.  This token can be obtained from the FarmBuild identity server.  
 
 #### OAuth2 Endpoint
 The following endpoint is used to access the FarmBuild Identity Server
 
-https://farmbuild-sts.dev.ag.ecodev.vic.gov.au/core/connect/token
+https://oauth-fb.agriculture.vic.gov.au/core/connect/token
 
 #### OAuth2 Header
 The OAuth2 standard uses the following content type
