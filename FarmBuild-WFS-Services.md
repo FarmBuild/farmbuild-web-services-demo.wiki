@@ -17,7 +17,7 @@ typeName=soils
 typeName=ruralparcels
 
 ##Using the WFS Service
-Submit a JSONP request to  https://farmbuild-ws.dev.ag.ecodev.vic.gov.au/soils.  This service accepts standard WFS parameters.
+Submit a JSONP request to the WFS end point specified above.  This service accepts standard WFS parameters.
 
 Optionally, you can include the "Filter" as a URL parameter to specify the bounding box of the area of concern.
 
