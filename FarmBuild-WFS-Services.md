@@ -7,14 +7,17 @@ Property will be published as a convenience but probably a rural filtered set an
 The services are built in REST principles that ensures the URLs conform to HTTP rules, so a wide range of clients can be used to interact with the service. The FarmBuild WFS Services are HTTP Get services.
 
 
-###End point for soils
-https://farmbuild-ws.dev.ag.ecodev.vic.gov.au/soils
+###WFS end point
+https://farmbuild-wfs.agriculture.vic.gov.au/geoserver/farmbuild/wfs
 
-###End point for parcels
-https://farmbuild-ws.dev.ag.ecodev.vic.gov.au/parcels
+###Soils function type
+typeName=soils
+
+###Rural parcels function type
+typeName=parcels
 
 ##Using the WFS Service
-Submit an HTTP GET request to  https://farmbuild-ws.dev.ag.ecodev.vic.gov.au/soils.
+Submit a JSONP request to  https://farmbuild-ws.dev.ag.ecodev.vic.gov.au/soils.
 
 Optionally, can include the "Filter" as a URL parameter to specify the bounding box of the area of concern.
 
