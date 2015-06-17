@@ -1,5 +1,7 @@
 ## Authentication
-FarmBuild Soil Areas service implements OAuth2 authentication mechanism and requires a token for connection.  This token can be obtained from the FarmBuild identity server.  
+FarmBuild Soil Areas service implements OAuth2 authentication mechanism and requires a token for connection.  This token can be obtained from the FarmBuild identity server. To obtain this token, a valid ClientId and ClientSecret are provided.  These are provided as part of the registration process.  An additional parameter called Scope is also required.  
+
+Currently, the only supported scope in farm build is SOIL_AREA_SERVICES.  Please note that scope is case sensitive.
 
 #### OAuth2 Endpoint
 The following endpoint is used to access the FarmBuild Identity Server
@@ -23,7 +25,7 @@ The following OAuth2 parameters are needed for the body of the token POST reques
 ![](https://raw.githubusercontent.com/FarmBuild/farmbuild/gh-pages/images/farmbuild-web-services-demo/authentication_token.png)
 
 #### OAuth2 Response
-The response returned contains an authorization access token. The FarmBuild Services have 3 services, but only Soil Area Service requires a token. Any (third-party) application should obtain a token from the FarmBuild Identity Server, specifying the scope as 'SOIL_AREA_SERVICES'.
+The response returned contains an authorization access token. 
 
 
 ![](https://raw.githubusercontent.com/FarmBuild/farmbuild/gh-pages/images/farmbuild-web-services-demo/access_token.png)
