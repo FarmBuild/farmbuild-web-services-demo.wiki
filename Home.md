@@ -1,8 +1,8 @@
 #Farm Build Web Services Demo
 
-This module has been developed to demonstrate the usage and capability of the Farm Build Web services.
+This module has been developed to demonstrate the usage and capability of the Farm Build WFS and Web services.
 
 In total there are  3 (three) functions demonstrated in this module.  They are:
-* [Authentication](https://github.com/FarmBuild/farmbuild-web-services-demo/wiki/FarmBuild-Authentication)
 * [WFS (Web Feature Service) Soils and Rural Parcels service](https://github.com/FarmBuild/farmbuild-web-services-demo/wiki/FarmBuild-WFS-Services)
-* [Soil area service](https://github.com/FarmBuild/farmbuild-web-services-demo/wiki/FarmBuild-Soil-Area-Service)
+* [OAuth2 Authentication for soil areas](https://github.com/FarmBuild/farmbuild-web-services-demo/wiki/FarmBuild-Authentication)
+* [Soil areas service](https://github.com/FarmBuild/farmbuild-web-services-demo/wiki/FarmBuild-Soil-Area-Service)
