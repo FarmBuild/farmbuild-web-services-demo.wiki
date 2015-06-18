@@ -4,5 +4,5 @@ This module has been developed to demonstrate the usage and capability of the Fa
 
 In total there are  3 (three) functions demonstrated in this module.  They are:
 * [WFS (Web Feature Service) Soils and Rural Parcels service](https://github.com/FarmBuild/farmbuild-web-services-demo/wiki/FarmBuild-WFS-Services)
-* [OAuth2 Authentication for soil areas](https://github.com/FarmBuild/farmbuild-web-services-demo/wiki/FarmBuild-Authentication)
+* [OAuth2 Authentication for soil areas](https://github.com/FarmBuild/farmbuild-web-services-demo/wiki/FarmBuild-OAuth2-Authentication)
 * [Soil areas service](https://github.com/FarmBuild/farmbuild-web-services-demo/wiki/FarmBuild-Soil-Area-Service)
