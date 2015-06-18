@@ -29,7 +29,7 @@ https://farmbuild-soil.agriculture.vic.gov.au/areas
 The soil area service will append the result to the FarmData block as the soils -> soilAreas attribute
 
 ```
-    "soils": {
+  "soils": {
     "soilAreas": {
       "dateLastUpdated": "2015-06-18T01:40:32",
       "types": [
