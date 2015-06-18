@@ -24,8 +24,8 @@ The POST body should include the Farm Build data as below.
 ### Output
 The soil area service will append the result to the FarmData block as the soils -> soilAreas attribute
 
->
-   "soils": {
+```
+    "soils": {
     "soilAreas": {
       "dateLastUpdated": "2015-06-18T01:40:32",
       "types": [
@@ -43,3 +43,4 @@ The soil area service will append the result to the FarmData block as the soils 
         }
       ]
     }
+```
