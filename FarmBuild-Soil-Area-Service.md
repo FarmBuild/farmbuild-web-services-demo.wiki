@@ -7,6 +7,7 @@ The service is built in REST principles that ensures the URLs conform to HTTP ru
 All requests to the FarmBuild Soil Area Service require an access token from FarmBuild Identity Server and input into the request header as follows. Refer [FarmBuild Authentication](https://github.com/FarmBuild/farmbuild-web-services-demo/wiki/FarmBuild-Authentication) to see how to obtain access token FarmBuild Security. It requires the scope to be SOIL_AREA_SERVICES.
 
 An example of the access token is provided below
+
 `access_token : eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiIsIng1dCI6InpmUDJxREpRSEdyZXU1RVRMeE4zUVpQd0xuUSIsImtpZCI6InpmUDJxREpRSEdyZXU1RVRMeE4zUVpQd0xuUSJ9.eyJjbGllbnRfaWQiOiJURVNUQ0xJRU5UIiwic2NvcGUiOiJXRlNfU0VSVklDRVMiLCJpc3MiOiJodHRwczovL2Zhcm1idWlsZC1zdHMuZGV2LmFnLmVjb2Rldi52aWMuZ292LmF1L2NvcmUiLCJhdWQiOiJodHRwczovL2Zhcm1idWlsZC1zdHMuZGV2LmFnLmVjb2Rldi52aWMuZ292LmF1L2NvcmUvcmVzb3VyY2VzIiwiZXhwIjox`
 
 ## Using the Farm Build Soil Area Service
