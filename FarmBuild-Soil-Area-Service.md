@@ -16,9 +16,13 @@ Submit a HTTP POST request to the end point.
 https://farmbuild-soil.agriculture.vic.gov.au/areas
 
 ### Input
-The POST request header must include a bearer attribute with the token value.
+*The POST request header must include the Authorization attribute with the token value prefix by the string "bearer"
 
-The POST body should include the Farm Build data as below.
+```
+ "Authorization" : "Bearer <<token value>>"
+```
+
+*The POST body should include the Farm Build data block containing the geometry data as below.
 [![](https://raw.githubusercontent.com/FarmBuild/farmbuild/gh-pages/images/farmbuild-web-services-demo/farm_data.png)](https://raw.githubusercontent.com/FarmBuild/farmbuild/gh-pages/images/farmbuild-web-services-demo/farm_data.png)
 
 ### Output
