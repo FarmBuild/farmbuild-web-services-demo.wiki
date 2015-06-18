@@ -6,6 +6,7 @@ Property will be published as a convenience but probably a rural filtered set an
 
 The services are built in REST principles that ensures the URLs conform to HTTP rules, so a wide range of clients can be used to interact with the service. The FarmBuild WFS Services are HTTP Get services.
 
+The consumption of the WFS services requires an understanding of the WFS standards.
 
 ###WFS end point
 https://farmbuild-wfs.agriculture.vic.gov.au/geoserver/farmbuild/wfs
