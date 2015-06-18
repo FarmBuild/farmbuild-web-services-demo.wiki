@@ -1,5 +1,5 @@
 ## Introduction
-The FarmBuild Soil Area Service allows you to take the property and paddocks features as an input and provides a breakdown by soil class and type into area (Ha) and percentage of property and paddocks.
+The FarmBuild Soil Area Service allows you to take the property and paddocks geometry features as an input and provides a breakdown by soil class and type into area (Ha) and percentage of property and paddocks.
 
 The service is built in REST principles that ensures the URLs conform to HTTP rules, so that a wide range of clients can be used to interact with the service. The FarmBuild Soil Area Service requires an input of the Farm Data based on an GeoServer output in Json format as shown below and a HTTP POST service. The output will have the soil information broken down for each paddock and well as the whole farm.
 
@@ -16,13 +16,13 @@ Submit a HTTP POST request to the end point along with the token and farm data b
 https://farmbuild-soil.agriculture.vic.gov.au/areas
 
 ### Input
-* The POST request header must include the Authorization attribute with the token value prefix by the string "bearer"
+* The POST request header must include the Authorization attribute with the token value prefix by the string "Bearer"
 
 ```
  "Authorization" : "Bearer <<token value>>"
 ```
-
-* The POST body should include the Farm Build data block containing the geometry data as below.
+ 
+* The POST body must include the Farm Build data block containing the geometry data as below.
 [![](https://raw.githubusercontent.com/FarmBuild/farmbuild/gh-pages/images/farmbuild-web-services-demo/farm_data.png)](https://raw.githubusercontent.com/FarmBuild/farmbuild/gh-pages/images/farmbuild-web-services-demo/farm_data.png)
 
 ### Output
