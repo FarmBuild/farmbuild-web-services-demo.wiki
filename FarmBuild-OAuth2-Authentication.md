@@ -20,8 +20,6 @@ The following OAuth2 parameters are needed for the body of the token POST reques
 * client_secret
 * scope
 
-The client_id and client_secret are provided at the end of the registration process.
-
 ###### Example
 
 ![](https://raw.githubusercontent.com/FarmBuild/farmbuild/gh-pages/images/farmbuild-web-services-demo/authentication_token.png)
