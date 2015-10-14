@@ -1,5 +1,5 @@
 ## Introduction
-FarmBuild WFS Services are published from Geoserver to be used in mapping components and also for general client use. It provides two services, soils and rural parcels.
+FarmBuild WFS Services are published from Geoserver to be used either in mapping components or for general client purpose. There are two services provided, soils and rural parcels.
 The key layer in this service is soils (ie 1:10,000 mapping in irrigation areas and Gippsland). 
 Property will be published as a convenience but probably a rural filtered set and also updated only annually. 
 
