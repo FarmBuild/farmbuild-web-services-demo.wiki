@@ -1,3 +1,16 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [Introduction](#introduction)
+  - [WFS end point](#wfs-end-point)
+  - [Soils function type](#soils-function-type)
+  - [Rural parcels function type](#rural-parcels-function-type)
+- [Using the WFS Service](#using-the-wfs-service)
+- [Output](#output)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 ## Introduction
 FarmBuild WFS Services are published from Geoserver to be used either in mapping components or for general client purpose. There are two services provided, soils and rural parcels.
 The key layer in this service is soils (ie 1:10,000 mapping in irrigation areas and Gippsland). 

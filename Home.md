@@ -1,3 +1,11 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [Farm Build Web Services Demo](#farm-build-web-services-demo)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 #Farm Build Web Services Demo
 
 This module has been developed to demonstrate the usage and capability of the Farm Build WFS and Web services.

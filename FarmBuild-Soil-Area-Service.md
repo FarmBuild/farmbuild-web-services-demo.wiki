@@ -1,3 +1,16 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [Introduction](#introduction)
+  - [Authentication](#authentication)
+- [Using the Farm Build Soil Area Service](#using-the-farm-build-soil-area-service)
+  - [End point](#end-point)
+  - [Input](#input)
+  - [Output](#output)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 ## Introduction
 The FarmBuild Soil Area Service allows you to take the property and paddocks geometry features as an input and provides a breakdown by soil class and type into area (Ha) and percentage of property and paddocks.
 
